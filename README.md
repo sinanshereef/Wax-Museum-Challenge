@@ -106,7 +106,7 @@ two_player_game.ipynb
 
 # 🎮 Wax Museum Challenge
 
-![Thumbnail](<img width="1376" height="768" alt="wax_image" src="https://github.com/user-attachments/assets/a96bf2e9-41a7-46e2-af2c-7dda78a291c4" />
+![Thumbnail](<img width="1376" height="768" alt="wax_20" src="https://github.com/user-attachments/assets/12b28c00-a65c-42ef-b090-f0b5ce8f3fdd" />
 )
 
 ---
