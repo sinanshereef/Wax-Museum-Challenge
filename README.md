@@ -1,4 +1,4 @@
-# 🎮 Wax Museum Challenge - Two Player AI Pose Game
+<img width="1376" height="768" alt="wax_image" src="https://github.com/user-attachments/assets/1e75454f-76f3-4167-b492-84f236915337" /># 🎮 Wax Museum Challenge - Two Player AI Pose Game
 
 ## 📌 Project Overview
 
@@ -103,6 +103,15 @@ two_player_game.ipynb
 7. First player to reach the winning condition wins the match.
 
 ---
+
+# 🎮 Wax Museum Challenge
+
+![Thumbnail](<img width="1376" height="768" alt="wax_image" src="https://github.com/user-attachments/assets/a96bf2e9-41a7-46e2-af2c-7dda78a291c4" />
+)
+
+---
+
+Real-time AI-powered two-player pose detection game built with OpenCV, MediaPipe, and Python.
 
 ## 🎥 Demo Video
 
