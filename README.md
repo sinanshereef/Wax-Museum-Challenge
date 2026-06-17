@@ -104,6 +104,14 @@ two_player_game.ipynb
 
 ---
 
+## 🎥 Demo Video
+
+Download and watch the demo:
+
+https://github.com/sinanshereef/Wax-Museum-Challenge/releases/latest
+
+---
+
 ## 📸 Future Improvements
 
 * Multiplayer mode
